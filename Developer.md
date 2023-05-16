@@ -1,5 +1,14 @@
 # Useful Commands
 
+## Submit a job
+
+1. Create a .jar file out of the job one wishes to run.
+
+2. Execute:
+```
+./bin/flink run <job-name>.jar
+```
+
 ## Open the Flink dashboard
 
 1. Open your browser.
