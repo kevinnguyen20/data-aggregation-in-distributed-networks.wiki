@@ -2,7 +2,7 @@
 
 ## Submit a job
 
-1. Create a .jar file out of the job one wishes to run.
+1. Create a .jar file out of the job one wishes to run (e.g., `mvn package`).
 
 2. Execute:
 ```
