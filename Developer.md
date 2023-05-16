@@ -9,6 +9,8 @@
 ./bin/flink run <job-name>.jar
 ```
 
+3.
+
 ## Open the Flink dashboard
 
 1. Open your browser.
