@@ -9,7 +9,7 @@
 ./bin/flink run <job-name>.jar
 ```
 
-3.
+3. Open the Flink dashboard to inspect the results.
 
 ## Open the Flink dashboard
 
