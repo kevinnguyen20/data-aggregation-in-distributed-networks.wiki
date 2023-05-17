@@ -7,6 +7,7 @@
 Example:
 ```
 path/to/pumba/executable netem --duration 60s delay --time 400 --jitter 30 --distribution normal jobmanager
+```
 
 ### Installing `iproute2` to use the `tc` command in pumba
 
