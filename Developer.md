@@ -14,7 +14,23 @@ docker network create <NAME_OF_NETWORK>
 
 2. Launch the JobManager:
 ```
-docker run --rm --name=jobmanager --network <NAME_OF_NETWORK> --publish 8081:8081 --env FLINK_PROPERTIES="${FLINK_PROPERTIES}" flink:1.12.7-scala_2.11 jobmanager
+docker run \
+    --rm \
+    --name=jobmanager \
+    --network flink-network \
+    --publish 8081:8081 \
+    --env FLINK_PROPERTIES="${FLINK_PROPERTIES}" \
+    flink:<TAG_OF_IMAGE> jobmanager
+```
+
+3. Launch a TaskManager:
+```
+docker run \
+    --rm \
+    --name=taskmanager \
+    --network flink-network \
+    --env FLINK_PROPERTIES="${FLINK_PROPERTIES}" \
+    flink:<TAG_OF_IMAGE> taskmanager
 ```
 
 ## pumba (still under construction)
