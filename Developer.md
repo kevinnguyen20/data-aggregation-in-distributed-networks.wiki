@@ -1,5 +1,22 @@
 # Useful Commands
 
+## Launching the JobManager
+
+In order to let containers communicate with each other, you have to create a docker network
+
+1. Network configurations:
+```
+FLINK_PROPERTIES="jobmanager.rpc.address: jobmanager"
+```
+```
+docker network create flink-network
+```
+
+2. Launch the JobManager:
+```
+docker run --rm --name=jobmanager --network flink-network --publish 8081:8081 --env FLINK_PROPERTIES="${FLINK_PROPERTIES}" flink:1.12.7-scala_2.11 jobmanager
+```
+
 ## pumba (still under construction)
 
 ### Running pumba
