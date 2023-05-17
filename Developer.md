@@ -1,21 +1,16 @@
 # Useful Commands
 
-## Submit a job
+## Submitting a job
 
 1. Create a .jar file out of the job one wishes to run (e.g., `mvn package`).
 
-2. Execute:
+2. There are two ways to submit a job to a Flink cluster. In the first approach the .jar file will be submitted via the command line.
 ```
 ./bin/flink run <job-name>.jar
 ```
 
-3. Open the Flink dashboard to inspect the results.
-
-## Open the Flink dashboard
-
-1. Open your browser.
-
-2. Type in the URL search field:
+In the second approach you can open the Flink dashboard in a browser of your choice via
 ```
 localhost:8081
 ```
+Click on the respective button on the left bar.
