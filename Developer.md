@@ -1,5 +1,39 @@
 # Useful Commands
 
+## pumba (still under construction)
+
+### Running pumba
+
+Example:
+```
+path/to/pumba/executable netem --duration 60s delay --time 400 --jitter 30 --distribution normal jobmanager
+
+### Installing `iproute2` to use the `tc` command in pumba
+
+**Note**: an image with the pre-installed `iproute2` will be built by @kevinnguyen20 as soon as possible.
+
+As the package `iproute2` is not pre-installed in the current Flink images avaiable on Dockerhub you have to install it manually everytime you want to restart the container.
+
+1. Find out the container ID
+```
+docker ps
+```
+
+2. Access the interactive command line inside the container
+```
+docker exec -it <container-id> bash
+```
+
+3. Execute the following commands inside the container:
+```
+apt-get update
+```
+```
+apt-get install iproute2
+```
+
+**Note**: if required, make sure that you have admin rights.
+
 ## Submitting a job
 
 1. Create a .jar file out of the job one wishes to run (e.g., `mvn package`).
