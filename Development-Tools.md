@@ -44,9 +44,12 @@ path/to/pumba/executable netem --duration 60s delay --time 400 --jitter 30 --dis
 
 ### Installing `iproute2` to use the `tc` command in pumba
 
-**Note**: an image with the pre-installed `iproute2` will be built by @kevinnguyen20 as soon as possible.
+As the package `iproute2` is not preinstalled in the Flink images available on Dockerhub you have to install it manually every time you want to restart the container. Therefore, when we want to build an image for our containers, we use a Dockerfile. Go to the root directory of our repository on your machine and type in the terminal the following command:
+```
+docker build -t <REPOSITORY_NAME>:<IMAGE_TAG>
+```
 
-As the package `iproute2` is not pre-installed in the current Flink images avaiable on Dockerhub you have to install it manually everytime you want to restart the container.
+Otherwise you are able to do it manually:
 
 1. Find out the container ID
 ```
