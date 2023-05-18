@@ -33,9 +33,11 @@ docker run \
     flink:<TAG_OF_IMAGE> taskmanager
 ```
 
-## pumba (still under construction)
+## pumba
 
 ### Running pumba
+
+Download the chaos tool from [pumba_releases](https://github.com/alexei-led/pumba/releases) page.
 
 Example:
 ```
