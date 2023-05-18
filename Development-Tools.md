@@ -39,7 +39,7 @@ docker run \
 
 Download the chaos tool from [pumba_releases](https://github.com/alexei-led/pumba/releases) page.
 
-Example:
+An example command for emulating delay with some jitter:
 ```
 path/to/pumba/executable netem --duration 60s delay --time 400 --jitter 30 --distribution normal jobmanager
 ```
