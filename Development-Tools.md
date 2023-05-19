@@ -43,6 +43,7 @@ An example command for emulating delay with some jitter:
 ```
 path/to/pumba/executable netem --duration 60s delay --time 400 --jitter 30 --distribution normal jobmanager
 ```
+![pumba-netem (2)](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/assets/79105432/edb6e151-55d0-4c96-8b5d-a0c480f93fe1)
 
 ### Installing `iproute2` to use the `tc` command in pumba
 
