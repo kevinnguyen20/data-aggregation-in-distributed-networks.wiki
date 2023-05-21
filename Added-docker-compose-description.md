@@ -33,6 +33,12 @@ docker run \
     flink:<TAG_OF_IMAGE> taskmanager
 ```
 
+## Using docker compose
+* Here we make use of the `docker-compose.yml`
+* In order to create and start the network containers which contain a job- and a taskmanager, you should execute `docker compose up` in the root directory, afterwards `docker compose start` can be used when no new changes are available
+* If you want to only stop the container and then use them again then use the `docker compose stop` command
+* With `docker compose down` one will stop and remove the running containers
+
 ## pumba
 
 ### Running pumba
