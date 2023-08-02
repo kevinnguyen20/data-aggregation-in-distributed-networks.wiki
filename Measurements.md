@@ -1,10 +1,24 @@
 # Preparation
 
-- `ping` tool
+- Command line tool: `ping`
+- Website: https://www.meter.net/tools/world-ping-test/
 
 # Network delays
 
-Continent | Country | Domain name | IP address | ttl | min/avg/max/mdev (ms)
-|---------|---------|-------------|------------|-----|---------------------|
-Europe | Germany | de-dofr.metercdn.net | 46.101.167.146 | 56 | 17.957/18.385/19.062/0.484
-Europe | Netherlands | nl-hostzealot.metercdn.net | 79.141.164.226 | 56 | 17.732/18.192/18.699/0.353
+Region | Country | Geographical distance to Berlin, Germany (km) | Domain name | IP address | ttl | min/avg/max/mdev (ms)
+|---------|---------|-----------------------------------------------|-------------|------------|-----|---------------------|
+Europe | Germany | 100 | de-dofr.metercdn.net | 46.101.167.146 | 56 | 17.957/18.385/19.062/0.484
+Europe | Netherlands | 300 | nl-hostzealot.metercdn.net | 79.141.164.226 | 56 | 17.732/18.192/18.699/0.353
+Europe | United Kingdom | 600 | gb-ln.metercdn.net | 88.80.190.238 | 55 | 37.225/37.503/37.808/0.188
+Europe | Italy | 1000 | it-ed.metercdn.net | 149.154.157.167 | 56 | 24.554/25.215/25.675/0.318
+Europe | Russia | 2000 | ru-ed2.metercdn.net | 213.183.56.89 | 57 | 54.207/54.507/54.899/0.187
+Asia | Israel | 3000 | il-ta.metercdn.net | 193.182.144.97 | 55 | 75.311/76.147/78.024/0.692
+Asia | Saudi Arabia | 4300 | sa-edgeuno.metercdn.com | 89.35.237.168 | 53 | 101.493/102.217/104.890/0.930
+South America | Chile | 5400 | cl-edgeuno.metercdn.com | 200.25.22.74 | 58 | 219.902/220.441/222.455/0.732
+South America | Brazil | 6000 | br-euforta.metercdn.com | 200.25.36.72 | 58 | 196.576/197.011/197.660/0.268
+Asia | India | 6100 | inde-vltr.metercdn.net | 139.84.167.59 | 51 | 168.598/169.519/171.158/0.781
+North America | USA (Seattle) | 8100 | ussea-dedipath.metercdn.net | 45.83.25.105 | 50 | 162.898/164.057/170.114/2.031
+Asia | Japan | 9200 | jp-tk2.metercdn.net | 139.162.127.196 | 51 | 244.635/245.143/245.589/0.256
+Asia | Singapore | 10200 | sg-ed.metercdn.net | 194.68.26.89 | 55 | 243.232/243.611/244.373/0.303
+North America | USA (Honolulu) | 11900 | hw-vltr.metercdn.net | 208.83.234.32 | 53 | 197.939/198.423/199.050/0.366
+Australia | Australia | 16300 | au-ml-vltr.metercdn.net | 67.219.102.28 | 55 | 279.887/280.197/280.551/0.235
