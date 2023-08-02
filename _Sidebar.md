@@ -3,9 +3,12 @@
 * Experiments
   * [Data generation][datageneration]
   * [Measurements][measurements]
-* [Developer guide][developerguide]
+* Developer guide
+  * [System architecture][systemarchitecture]
+  * [Docker guide][dockerguide]
 
 [home]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki
 [measurements]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Measurements
 [datageneration]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Data-Generation
-[developerguide]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki
+[systemarchitecture]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/System-Architecture
+[dockerguide]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Added-docker-compose-description
