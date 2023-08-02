@@ -1,8 +1,14 @@
 # Data Aggregation in Distributed Networks
 * [Home][home]
+
+***
+
 * Experiments
   * [Data generation][datageneration]
   * [Measurements][measurements]
+
+***
+
 * Developer guide
   * [System architecture][systemarchitecture]
   * [Docker guide][dockerguide]
