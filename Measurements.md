@@ -3,7 +3,7 @@
 - Command-line tool: `ping`
 - Website: https://www.meter.net/tools/world-ping-test/
 
-The round-trip time (RTT) of selected servers has been measured using the command-line tool ping. For each server, 10 ICMP packets have been sent to calculate the minimum, maximum, average, and mean deviation.
+The round-trip time (RTT) of selected servers has been measured using the command-line tool ping. For each server, 10 ICMP packets have been sent to calculate the minimum, maximum, average, and mean deviation. The distances between the servers to Berlin, Germany, were extracted from https://www.meter.net/tools/world-ping-test/ and were rounded to 100 km.
 
 # Network delays
 
