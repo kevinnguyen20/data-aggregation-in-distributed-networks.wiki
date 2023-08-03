@@ -1,26 +1,15 @@
-# Data Generation via Python Script
+# Local deployment
 
-The data generation rate was ~ 33,000 records/s. 10,000,000 records were generated in approx. 5 min.
+Both Apache Flink clusters run on the same local host. A message, which is sent from one to cluster to the other cluster, has almost no network delay (< 1ms). Therefore, we implemented a routine to simulate network delay for messages sent between these clusters. Selected delays have been manually measured in order to ensure authenticity (cf. the respective [wiki page](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Measurements)). The Gaussian distribution has been used ranging from _min_ to _max_ with _mean_ and _mean deviation_ given by the command-line tool `ping`. 
 
-Method | Processing time for 10,000,000 records | Throughput
+Method | Length of time for generating 10,000,000 records | Data generation rate
 |---|---|---|
-No delays, records sent via Apache Kafka to Apache Flink | ~ 5 min | ~ 33,000 records/s
-With delays (first server: 17.957ms, 18.385ms, 19.062ms, 0.484ms min/avg/max/mdev, second server: 17.732ms, 18.192ms, 18.699ms, 0.353ms min/avg/max/mdev), records sent via Apache Kafka to Apache Flink | ~ 25 h | ~ 100 records/s
+Python, sending records via Kafka to Flink | ~ 5 min | ~ 33,000 records/s
+Java, sending records via Kafka to Flink | ~ 15 s | ~ 650,000 records/s
+Python, records saved in a file | ~ 50 s | ~ 200,000 records/s
+Java, records saved in a file | ~ 25 s | ~ 400,000 records/s
+C, records saved in a file | ~ 18 s | ~ 550,000 records/s
 
-# Integrated Data Generator in a Flink job
+# Docker Deployment
 
-The data generation rate was ~ 650,000 records/s. 10,000,000 records were generated in approx. 15 s.
-
-Method | Processing time for 10,000,000 records | Throughput
-|---|---|---|
-No delays, records sent via Apache Kafka to Apache Flink | ~ 1 min 50 s | ~ 91,000 records/s
-
-# Pre-Generated File of Records
-
-10,000,000 records were processed in approx. 100s. The data generation rate was ~ 100,000 records/s. 10,000,000 records have been processed in approx. 1 min 40 s, leading to a processing rate of 100,000 records/s
-
-Method | Data generation time for 10,000,000 records | Data generation rate
-|---|---|---|
-Python | ~ 50s | ~ 200,000 records/s
-Java | ~ 24s | ~ 400,000 records/s
-C | ~ 18s | ~ 550,000 records/s
+# Field Test
