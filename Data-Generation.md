@@ -17,6 +17,8 @@ No delays, records sent via Apache Kafka to Apache Flink | ~ 1 min 50 s | ~ 91,0
 
 # Pre-Generated File of Records
 
+10,000,000 records were processed in approx. 100s. The data generation rate was ~ 100,000 records/s.
+
 Method | Data generation time for 10,000,000 records | Data generation rate
 |---|---|---|
 Python | ~ 50s | ~ 200,000 records/s
