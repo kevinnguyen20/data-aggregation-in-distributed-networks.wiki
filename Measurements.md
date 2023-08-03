@@ -1,5 +1,7 @@
 # Preparation
 
+## Prerequisites
+
 - Command-line tool: `ping`
 - Website: https://www.meter.net/tools/world-ping-test/
 
@@ -7,7 +9,7 @@ The round-trip time (RTT) of selected servers has been measured using the comman
 
 [Kaune et al.](#additional-references) present selected delays for all continents. But as the paper was published in 2009, the delays could have been reduced due to technological advancements making the values obsolete.
 
-# Network delays
+## Network delays
 
 Region | Country | Approx. distance to Berlin, Germany (km) | Domain name | IP address | ttl (64) | min/avg/max/mdev (ms)
 |---------|---------|-----------------------------------------------|-------------|------------|-----|---------------------|
@@ -26,6 +28,8 @@ Asia | Japan | 9200 | jp-tk2.metercdn.net | 139.162.127.196 | 51 | 244.635/245.1
 Asia | Singapore | 10200 | sg-ed.metercdn.net | 194.68.26.89 | 55 | 243.232/243.611/244.373/0.303
 North America | USA (Honolulu) | 11900 | hw-vltr.metercdn.net | 208.83.234.32 | 53 | 197.939/198.423/199.050/0.366
 Australia | Australia | 16300 | au-ml-vltr.metercdn.net | 67.219.102.28 | 55 | 279.887/280.197/280.551/0.235
+
+# Conduction
 
 # Additional References
 
