@@ -31,6 +31,18 @@ Australia | Australia | 16300 | au-ml-vltr.metercdn.net | 67.219.102.28 | 55 | 2
 
 # Conduction
 
+## Local deployment
+
+The following table shows the length of time in order to process 10,000,000 records and the data processing rate.
+
+Method | Length of time for processing 10,000,000 records | Data processing rate
+|---|---|---|
+Delays of incoming records for the first cluster: 17.957ms, 18.385ms, 19.062ms, 0.484ms min/avg/max/mdev, second cluster: 17.732ms, 18.192ms, 18.699ms, 0.353ms min/avg/max/mdev | ~ 25 h | ~ 100 records/s
+|||
+Python, sending records via Kafka to Flink (no network delays) | ~ 5 min | ~ 33,000 records/s
+Java, sending records via Kafka to Flink (no network delays) | ~ 1 min 50 s | ~ 91,000 records/s
+Records saved in a file (no network delays) | ~ 1 min 40 s | ~ 100,000 records/s
+
 # Additional References
 
 - S. Kaune, K. Pussep, C. Leng, A. Kovacevic, G. Tyson, and R. Steinmetz, "Modelling the internet delay space based on geographical locations," in 2009 17th Euromicro International Conference on Parallel, Distributed and Network-based Processing, pp. 301-310, 2009.
