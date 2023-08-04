@@ -43,7 +43,7 @@ Python, sending records via Kafka to Flink (no network delays) | ~ 5 min | ~ 33,
 Java, sending records via Kafka to Flink (no network delays) | ~ 1 min 50 s | ~ 91,000 records/s
 Records saved in a file (no network delays) | ~ 1 min 40 s | ~ 100,000 records/s
 
-## Metrics that can be changed for experiments
+## Experiment with the following values for experiments
 * In `delays.txt` you can find different values for the delays according to the position of the server. Choose which server and the respective delay you want to use and set it in the `standalone.sh` script by adjusting the following line `python3 script_name.py <number_of_cluster> <line_index>`
 * You could change the filter function in the `DataStreamJob` files and the duration of windows in seconds.
 
