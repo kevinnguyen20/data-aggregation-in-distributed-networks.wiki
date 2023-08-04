@@ -12,5 +12,3 @@ Java, records saved in a file | ~ 25 s | ~ 400,000 records/s
 C, records saved in a file | ~ 18 s | ~ 550,000 records/s
 
 # Docker Deployment
-
-# Field Test
