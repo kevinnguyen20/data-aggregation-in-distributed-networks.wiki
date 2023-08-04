@@ -11,6 +11,6 @@ Python, records saved in a file | ~ 50 s | ~ 200,000 records/s
 Java, records saved in a file | ~ 25 s | ~ 400,000 records/s
 C, records saved in a file | ~ 18 s | ~ 550,000 records/s
 
-*Note*: The first two measurements happened with Flink clusters running, the last three without them running.
+**Note**: The first two measurements happened with Flink clusters running, the last three without them running.
 
 # Docker Deployment
