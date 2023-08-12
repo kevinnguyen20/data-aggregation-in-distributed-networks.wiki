@@ -12,9 +12,11 @@
 * Developer guide
   * [System architecture][systemarchitecture]
   * [Docker guide][dockerguide]
+  * [Data generator in C][datageneratorinc]
 
 [home]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki
 [measurements]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Measurements
 [datageneration]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Data-Generation
 [systemarchitecture]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/System-Architecture
 [dockerguide]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Added-docker-compose-description
+[datageneratorinc]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Data-Generator-in-C
