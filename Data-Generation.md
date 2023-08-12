@@ -5,6 +5,7 @@ Both Apache Flink clusters run on the same local host. A message, which is sent 
 Method | Length of time for generating 10,000,000 records | Data generation rate
 |---|---|---|
 Python, sending records via Kafka to Flink | ~ 5 min | ~ 33,000 records/s
+C, sending records via Kafka to Flink | ~ 26 s | ~ 385,000 records/s
 Java, sending records via Kafka to Flink | ~ 15 s | ~ 650,000 records/s
 |||
 Python, records saved in a file | ~ 50 s | ~ 200,000 records/s
