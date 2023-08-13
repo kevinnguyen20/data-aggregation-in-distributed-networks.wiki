@@ -11,7 +11,7 @@ sudo apt-get install librdkafka-dev
 
 2. Install the JSON library for C.
 ```
-sudo apt install libjson-dev
+sudo apt install libcjson-dev
 ```
 
 # References
