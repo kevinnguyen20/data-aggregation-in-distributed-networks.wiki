@@ -103,3 +103,9 @@ In the second approach you can open the Flink dashboard in a browser of your cho
 localhost:8081
 ```
 Click on the respective button on the left bar.
+
+# References
+
+- Running Kafka in Docker: https://www.baeldung.com/kafka-docker-connection
+  - Further reading: https://www.architect.io/blog/2021-01-26/kafka-docker-tutorial/
+- Testing Kafka in Docker app with consumers and producers: https://medium.com/@clasikas/kafka-in-docker-container-and-command-line-67bb0eb2d
