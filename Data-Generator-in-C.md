@@ -9,7 +9,10 @@ sudo apt update
 sudo apt-get install librdkafka-dev
 ```
 
-2. Download the files from https://github.com/DaveGamble/cJSON/blob/master/cJSON.c and https://github.com/DaveGamble/cJSON/blob/master/cJSON.h and move them in the `\data-generators` directory. 
+2. Install the JSON library for C.
+```
+sudo apt install libjson-dev
+```
 
 # References
 
