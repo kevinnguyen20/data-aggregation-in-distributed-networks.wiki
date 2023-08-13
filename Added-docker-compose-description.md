@@ -1,3 +1,12 @@
+# Prerequisites
+
+```
+docker pull zookeeper:3.7.1-temurin
+```
+```
+docker pull bitnami/kafka:3.4
+```
+
 # Useful Commands
 
 ## Launching the JobManager
