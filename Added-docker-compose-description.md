@@ -4,7 +4,7 @@
 docker pull zookeeper:3.7.1-temurin
 ```
 ```
-docker pull bitnami/kafka:3.4
+docker pull confluentinc/cp-kafka:7.2.6
 ```
 
 # Useful Commands
