@@ -108,4 +108,5 @@ Click on the respective button on the left bar.
 
 - Running Kafka in Docker: https://www.baeldung.com/kafka-docker-connection
   - Further reading: https://www.architect.io/blog/2021-01-26/kafka-docker-tutorial/
+  - Detailed Docker setup: https://rmoff.net/2018/08/02/kafka-listeners-explained/
 - Testing Kafka in Docker app with consumers and producers: https://medium.com/@clasikas/kafka-in-docker-container-and-command-line-67bb0eb2d
