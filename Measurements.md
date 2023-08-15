@@ -47,6 +47,15 @@ Records saved in a file (no network delays) | ~ 1 min 40 s | ~ 100,000 records/s
 * In `delays.txt` you can find different values for the delays according to the position of the server. Choose which server and the respective delay you want to use and set it in the `standalone.sh` script by adjusting the following line `python3 continuosData.py <number_of_cluster> <line_index>` or whatever generator you want to use.
 * You could change the filter function in the `DataStreamJob` files and the duration of windows in seconds.
 
+# References
+
+- Measuring latency:
+  - https://docs.immerok.cloud/docs/explainers/flink/understanding-measuring-and-reducing-latency-in-your-apache-flink-application/
+  - https://docs.immerok.cloud/docs/how-to-guides/development/measuring-latency/
+  - https://github.com/immerok/recipes/blob/main/measuring-latency/src/main/java/com/immerok/cookbook/MeasuringLatency.java
+  - https://flink.apache.org/2022/05/18/getting-into-low-latency-gears-with-apache-flink-part-one/
+  - https://flink.apache.org/2022/05/23/getting-into-low-latency-gears-with-apache-flink-part-two/
+  - https://www.youtube.com/watch?v=4dwwokhQHwo
 
 # Additional References
 
