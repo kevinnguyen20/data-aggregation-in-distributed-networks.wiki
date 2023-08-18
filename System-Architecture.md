@@ -1,6 +1,7 @@
 # Overview
 
-![image](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/assets/79105432/47c2c361-84de-42f4-8cab-57f942a03ff5)
+![image](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/assets/79105432/c4118755-a594-401b-8342-72ec61a535d5)
+
 
 
 # Description
