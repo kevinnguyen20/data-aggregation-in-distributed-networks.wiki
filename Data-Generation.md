@@ -20,7 +20,7 @@ Method | Length of time for generating 10,000,000 records | Data generation rate
 |---|---|---|
 Python, sending records via Kafka to Flink | ~ 5 min | ~ 33,000 records/s
 C, sending records via Kafka to Flink | ~ 30 s | ~ 335,000 records/s
-Java, sending records via Kafka to Flink | ~ 14 s | ~ 700,000 records/s
+Java, sending records via Kafka to Flink | ~ 17 s | ~ 580,000 records/s
 |||
 Python, records saved in a file | ~ 50 s | ~ 200,000 records/s
 Java, records saved in a file | ~ 25 s | ~ 400,000 records/s
