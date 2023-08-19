@@ -2,7 +2,7 @@
 
 Both Apache Flink clusters run on the same local host. A message, which is sent from one to cluster to the other cluster, has almost no network delay (< 1ms). Therefore, we implemented a routine to simulate network delays for messages sent between these clusters. Selected delays have been manually measured in order to ensure authenticity (cf. the respective [wiki page](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Measurements)). The Gaussian distribution has been used ranging from _min_ to _max_ with _mean_ and _mean deviation_ given by the command-line tool `ping`.
 
-Method | Length of time for generating 10,000,000 records | Data generation rate
+Method | Time for generating 10,000,000 records | Data generation rate
 |---|---|---|
 Python, sending records via Kafka to Flink | ~ 5 min | ~ 33,000 records/s
 C, sending records via Kafka to Flink | ~ 26 s | ~ 385,000 records/s
@@ -16,7 +16,7 @@ C, records saved in a file | ~ 18 s | ~ 550,000 records/s
 
 # Docker Deployment
 
-Method | Length of time for generating 10,000,000 records | Data generation rate
+Method | Time for generating 10,000,000 records | Data generation rate
 |---|---|---|
 C, sending records via Kafka to Flink | ~ 30 s | ~ 335,000 records/s
 Java, sending records via Kafka to Flink | ~ 17 s | ~ 580,000 records/s
