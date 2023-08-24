@@ -47,6 +47,13 @@ Records saved in a file (no network delays) | ~ 1 min 40 s | ~ 100,000 records/s
 * In `delays.txt` you can find different values for the delays according to the position of the server. Choose which server and the respective delay you want to use and set it in the `standalone.sh` script by adjusting the following line `python3 continuosData.py <number_of_cluster> <line_index>` or whatever generator you want to use.
 * You could change the filter function in the `DataStreamJob` files and the duration of windows in seconds.
 
+# Throughput
+
+Delay | Records per second
+|---|---|
+0 | 25260
+1 | 24914
+
 # References
 
 - Measuring latency:
