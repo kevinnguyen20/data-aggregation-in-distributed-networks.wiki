@@ -38,6 +38,10 @@ Australia | Australia | 16300 | au-ml-vltr.metercdn.net | 67.219.102.28 | 55 | 2
 
 **Note**: Only the inter-cluster delay has been used in our experiments.
 
+# Extracting throughput and latency
+
+In order the extract the throughput and the end-to-end latency of the application, open the `start.sh` script and comment out the respective lines of code. The script will automatically measure the throughput and latency after 300 seconds (the value can be set arbitrary). Values will be read from the log files and the results will be printed on the console. For further information, confer `shell-scripts/extract-throughtput.sh` and `shell-scripts/extract-latency`.
+
 # References
 
 - Measuring latency:
