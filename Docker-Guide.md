@@ -1,7 +1,10 @@
 # Prerequisites
 
-1. Change the value of `Docker_DEPLOYMENT` to `true` in _./config.sh_.
-2. Run `./start.sh`.
+1. Make sure the config variables are set correctly in ./config.sh
+
+2. Change the value of `Docker_DEPLOYMENT` to `true` in _./config.sh_.
+
+3. Run `./start.sh`.
 
 # References
 
