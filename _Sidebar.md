@@ -2,13 +2,10 @@
 * [Home][home]
 
 ***
-
 * [Experiments][experiments]
   * [Data generation][datageneration]
   * [Measurements][measurements]
-
 ***
-
 * Developer guide
   * [System architecture][systemarchitecture]
   * [Docker guide][dockerguide]
