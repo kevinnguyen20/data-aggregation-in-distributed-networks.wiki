@@ -4,7 +4,9 @@
 
 2. Change the value of `Docker_DEPLOYMENT` to `true` in _./config.sh_.
 
-3. Run `./start.sh`.
+3. Create a directory `jobs` in `docker-app`. You only have to do it once.
+
+4. Run `./start.sh`.
 
 # References
 
