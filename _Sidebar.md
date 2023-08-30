@@ -19,5 +19,5 @@
 [experiments]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Experiments
 [datageneration]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Data-Generation
 [systemarchitecture]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/System-Architecture
-[dockerguide]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Added-docker-compose-description
+[dockerguide]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Docker-Guide
 [datageneratorinc]: https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/wiki/Data-Generator-in-C
