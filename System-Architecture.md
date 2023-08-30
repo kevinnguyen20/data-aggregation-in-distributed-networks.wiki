@@ -1,9 +1,19 @@
 # Overview
 
-![image](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/assets/79105432/538f3b0f-073b-41a2-bb26-773c77d9cb7d)
+## Local deployment
+
+![image](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/assets/58821481/6ab032bf-c842-4ff8-83b4-a3717a4d8190)
+
+
+## Docker
+
+![image](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/assets/58821481/ffc2e0e5-d5b8-4fa6-8385-27e5fcbb826f)
 
 
 # Description
+
+![image](https://github.com/kevinnguyen20/data-aggregation-in-distributed-networks/assets/58821481/7a3e745c-9967-4f65-941f-a4c66ec6471c)
+
 
 Each data generator can generate a certain amount of messages to each cluster. The input data is considered as an unbounded data stream.
 
