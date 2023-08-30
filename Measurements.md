@@ -31,9 +31,12 @@ Australia | Australia | 16300 | au-ml-vltr.metercdn.net | 67.219.102.28 | 55 | 2
 
 # Experiment with the following values for experiments
 
-* In `delays.txt` you can find different values for the delays according to the position of the server. Choose which server and the respective delay you want to use and set it in the `standalone.sh` script by adjusting the following line `python3 continuosData.py <number_of_cluster> <line_index>` or whatever generator you want to use.
+* Data generator delays: In `delays.txt` you can find different values for the delays according to the position of the server. Choose which server and the respective delay you want to use and set it in the `standalone.sh` script by adjusting the following line `python3 continuosData.py <number_of_cluster> <line_index>` or whatever generator you want to use.
+* Inter-cluster delays: Change the respective line in `DataStreamJob` located in the first cluster (1-15).
 * You could change the filter function in the `DataStreamJob` files and the duration of windows in seconds.
 * Another option is to change the bounded out-of-orderness. It determines the level of determinism of the Watermarking heuristic used in our implementation.
+
+**Note**: Only the inter-cluster delay has been used in our experiments.
 
 # References
 
