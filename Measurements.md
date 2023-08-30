@@ -44,7 +44,5 @@ Australia | Australia | 16300 | au-ml-vltr.metercdn.net | 67.219.102.28 | 55 | 2
   - https://flink.apache.org/2022/05/18/getting-into-low-latency-gears-with-apache-flink-part-one/
   - https://flink.apache.org/2022/05/23/getting-into-low-latency-gears-with-apache-flink-part-two/
   - https://www.youtube.com/watch?v=4dwwokhQHwo
-
-# Additional References
-
-- S. Kaune, K. Pussep, C. Leng, A. Kovacevic, G. Tyson, and R. Steinmetz, "Modelling the internet delay space based on geographical locations," in 2009 17th Euromicro International Conference on Parallel, Distributed and Network-based Processing, pp. 301-310, 2009.
+- Overview of selected delays:
+  - S. Kaune, K. Pussep, C. Leng, A. Kovacevic, G. Tyson, and R. Steinmetz, "Modelling the internet delay space based on geographical locations," in 2009 17th Euromicro International Conference on Parallel, Distributed and Network-based Processing, pp. 301-310, 2009.
