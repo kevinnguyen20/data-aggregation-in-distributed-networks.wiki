@@ -1,6 +1,6 @@
 We conducted throughput and end-to-end latency tests under three different parameters: inter-cluster delay, transmission buffer size, and lateness tolerance.
 
-* **The Inter-Cluster Delay**: This is the delay which is applied before sending data from the first to the second cluster. Delays were based on values from a respective file created during the preparation step mentioned earlier. As both clusters run on \texttt{localhost} resulting in an inter-cluster delay less than 1 ms, introducing our own delay mechanism was necessary.
+* **The Inter-Cluster Delay**: This is the delay which is applied before sending data from the first to the second cluster. Delays were based on values from a respective file created during the preparation step mentioned earlier. As both clusters run on _localhost_ resulting in an inter-cluster delay less than 1 ms, introducing our own delay mechanism was necessary.
 
 * **Transmission Buffer Size**: We used a buffer equivalent to the window for aggregating records before sending them from the first cluster to the second cluster. The range of buffer values was from 1 ms to 60 seconds. Values exceeding 60 seconds are not worth taking into account because they caused system instability and required additional memory configurations as all the states must be saved in the meantime, i.e., before the window "fires".
 
