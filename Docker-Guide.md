@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. Make sure the config variables are set correctly in ./config.sh
+1. Make sure the config variables are set correctly in _./config.sh_.
 
 2. Change the value of `Docker_DEPLOYMENT` to `true` in _./config.sh_.
 
