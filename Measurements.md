@@ -29,30 +29,11 @@ Asia | Singapore | 10200 | sg-ed.metercdn.net | 194.68.26.89 | 55 | 243.232/243.
 North America | USA (Honolulu) | 11900 | hw-vltr.metercdn.net | 208.83.234.32 | 53 | 197.939/198.423/199.050/0.366
 Australia | Australia | 16300 | au-ml-vltr.metercdn.net | 67.219.102.28 | 55 | 279.887/280.197/280.551/0.235
 
-# Conduction
+# Experiment with the following values for experiments
 
-## Local deployment
-
-The following table shows the length of time in order to process 10,000,000 records and the data processing rate.
-
-Method | Length of time for processing 10,000,000 records | Data processing rate
-|---|---|---|
-Delays of incoming records for the first cluster: 17.957ms, 18.385ms, 19.062ms, 0.484ms min/avg/max/mdev, second cluster: 17.732ms, 18.192ms, 18.699ms, 0.353ms min/avg/max/mdev | ~ 25 h | ~ 100 records/s
-|||
-Python, sending records via Kafka to Flink (no network delays) | ~ 5 min | ~ 33,000 records/s
-Java, sending records via Kafka to Flink (no network delays) | ~ 1 min 50 s | ~ 91,000 records/s
-Records saved in a file (no network delays) | ~ 1 min 40 s | ~ 100,000 records/s
-
-## Experiment with the following values for experiments
 * In `delays.txt` you can find different values for the delays according to the position of the server. Choose which server and the respective delay you want to use and set it in the `standalone.sh` script by adjusting the following line `python3 continuosData.py <number_of_cluster> <line_index>` or whatever generator you want to use.
 * You could change the filter function in the `DataStreamJob` files and the duration of windows in seconds.
-
-# Throughput
-
-Delay | Records per second
-|---|---|
-0 | 25260
-1 | 24914
+* Another option is to change the bounded out-of-orderness. It determines the level of determinism of the Watermarking heuristic used in our implementation.
 
 # References
 
