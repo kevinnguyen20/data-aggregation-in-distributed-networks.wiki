@@ -20,3 +20,7 @@ Method | Time for generating 10,000,000 records | Data generation rate
 |---|---|---|
 C, sending records via Kafka to Flink | ~ 30 s | ~ 335,000 records/s
 Java, sending records via Kafka to Flink | ~ 17 s | ~ 580,000 records/s
+
+# Remarks
+
+It is advised to avoid using the Java-based data generator due to its dependency on the Flink job. In a geo-distributed scenario involving servers dispersed across various global locations, it is essential to decouple the data generator from the Flink clusters. As such, we recommend deploying the C-based data generator, which has demonstrated both robustness and speed.
